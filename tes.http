@@ -1,0 +1,40 @@
+
+## GET Semua Motor
+GET http://localhost:3000/motor
+Accept: application/json
+
+## POST Tambah Data Motor
+
+POST http://localhost:3000/motor
+Content-Type: application/json
+
+{
+  "merk": "Honda",
+  "tipe": "Beat Street",
+  "tahun": 2021,
+  "warna": "Hitam",
+  "harga": 17000000
+}
+
+## GET Motor Berdasarkan ID
+
+GET http://localhost:3000/motor/1
+Accept: application/json
+
+## PUT Update Data Motor
+
+PUT http://localhost:3000/motor/1
+Content-Type: application/json
+
+{
+  "merk": "Yamaha",
+  "tipe": "Aerox 155",
+  "tahun": 2022,
+  "warna": "Merah",
+  "harga": 23000000
+}
+
+## DELETE Hapus Motor Berdasarkan ID
+
+DELETE http://localhost:3000/motor/1
+Accept: application/json
